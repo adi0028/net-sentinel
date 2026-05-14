@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1 {
+    color: #38bdf8;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+.actions {
+    margin: 20px 0;
+}
+
+.actions a {
+    display: inline-block;
+    margin-right: 15px;
+    padding: 10px 16px;
+    background: #38bdf8;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1e293b;
+}
+
+th, td {
+    border: 1px solid #334155;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #0ea5e9;
+    color: black;
+}

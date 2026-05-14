@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Net Sentinel Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Net Sentinel Dashboard</h1>
+
+        <div class="actions">
+            <a href="/start-sniff">Start Packet Capture</a>
+            <a href="/scan-vuln">Run Vulnerability Scan</a>
+        </div>
+
+        <h2>Captured Alerts</h2>
+
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Source IP</th>
+                <th>Destination IP</th>
+                <th>Protocol</th>
+                <th>Destination Port</th>
+                <th>Status</th>
+            </tr>
+            {% for alert in alerts %}
+            <tr>
+                <td>{{ alert.time }}</td>
+                <td>{{ alert.source_ip }}</td>
+                <td>{{ alert.destination_ip }}</td>
+                <td>{{ alert.protocol }}</td>
+                <td>{{ alert.destination_port }}</td>
+                <td>{{ alert.status }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</body>
+</html>
